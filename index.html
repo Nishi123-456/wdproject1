@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artist Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 20px 10%;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background: #444;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0; padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav ul li {
+      display: inline;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 20px;
+      display: block;
+    }
+    nav ul li a:hover {
+      background: #666;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      border-bottom: 2px solid #222;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    /* Artwork gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    /* Exhibition & events list */
+    .list-item {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 6px #ccc;
+    }
+    /* Contact form */
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px #bbb;
+      max-width: 600px;
+      margin: 0 auto 40px auto;
+    }
+    form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    form input[type="text"],
+    form input[type="email"],
+    form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      resize: vertical;
+    }
+    form textarea {
+      height: 120px;
+    }
+    form button {
+      margin-top: 20px;
+      background-color: #222;
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background-color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 15px 10%;
+      background: #222;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Artist Name</h1>
+    <p>Painter | Illustrator | Mixed Media Artist</p>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#artwork">Artwork</a></li>
+      <li><a href="#exhibitions">Exhibitions</a></li>
+      <li><a href="#events">Upcoming Events</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="artwork" class="container">
+    <h2>Artwork</h2>
+    <div class="gallery">
+      <img src="https://images.saatchiart.com/saatchi/965013/art/12851367/11913545-DTKOUNSH-7.jpg" alt="Artwork 1 - Landscape painting" />
+      <img src="https://i.pinimg.com/736x/06/ba/eb/06baeb78f44061c117d3e0ce122c139c.jpg" alt="Artwork 2 - Abstract colors" />
+      <img src="https://i.pinimg.com/474x/e4/8d/f4/e48df46200305a6bb98752735f1f2d12.jpg" alt="Artwork 3 - Portrait drawing" />
+      <img src="https://anitasagastegui.com/wp-content/uploads/2020/04/8th_grade_handmade-paperphoto-transfer_collage-2.jpg?w=1024" alt="Artwork 4 - Mixed media collage" />
+    </div>
+  </section>
+
+  <section id="exhibitions" class="container">
+    <h2>Exhibitions</h2>
+    <div class="list-item">
+      <h3>Modern Art Gallery, New York</h3>
+      <p><strong>Date:</strong> March 15 - April 10, 2025</p>
+      <p>Featured works from the "Color & Form" series exploring abstract expressionism.</p>
+    </div>
+    <div class="list-item">
+      <h3>Art Expo 2024, London</h3>
+      <p><strong>Date:</strong> September 5 - 20, 2024</p>
+      <p>Group exhibition including mixed media and digital art presentations.</p>
+    </div>
+  </section>
+
+  <section id="events" class="container">
+    <h2>Upcoming Events</h2>
+    <div class="list-item">
+      <h3>Live Painting Session</h3>
+      <p><strong>Date:</strong> March-5,2026
+
+          <section id="contact" class="container">
+    <h2>contact</h2>
+    <div class="list-item">
+      <p>Live@panting<p>
